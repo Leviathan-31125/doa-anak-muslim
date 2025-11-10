@@ -2,3 +2,68 @@ html {
   height: 100%;
   width: 100%;
 }
+
+body {
+  background-color: #d1ffd1;
+  margin: 100px;
+}
+
+p,
+li {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  color: #454545;
+}
+
+h1 {
+  font-size: 30pt;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Rowdies", sans-serif;
+  font-weight: 400;
+  color: #055205;
+}
+
+.container {
+  padding: 60px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 20px;
+}
+
+header nav ul li {
+  list-style-type: none;
+  display: inline;
+  padding: 15px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+header {
+  background-color: #055205;
+  border-radius: 20px;
+  padding-block: 10px;
+  border-width: 5px;
+  border-color: white;
+  border-style: dashed;
+}
+
+.active-menu {
+  background-color: white;
+  color: #055205;
+  padding-block: 5px;
+  padding-inline: 20px;
+  border-radius: 20px
+}
